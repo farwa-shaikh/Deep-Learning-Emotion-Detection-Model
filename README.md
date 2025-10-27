@@ -1,4 +1,4 @@
-# Deep-Learning-Emotion-Detection-Model
+Deep-Learning-Emotion-Detection-Model
 
 This project aims to detect emotions from speech using deep learning models. The project includes models such as CNN, ResNet, and Transformer, trained on various datasets.
 
@@ -80,3 +80,4 @@ A presentation on speech recognition is available in the `Speech Recognition - M
 ## License
 
 This project is licensed under the MIT License.
+
