@@ -11,8 +11,7 @@ The datasets used for training the models can be found in the `Dataset links.txt
 1. [Papers with Code - Speech Emotion Recognition Datasets](https://paperswithcode.com/task/speech-emotion-recognition#datasets)
 2. [CREMA-D Audio Sample](https://github.com/CheyneyComputerScience/CREMA-D/blob/master/AudioWAV/1001_IWL_HAP_XX.wav)
 
-## Models
-
+## Model
 ### CNN Model
 
 The CNN model is stored in the `CNN Model/` directory as `my_cnn_model.h5`.
